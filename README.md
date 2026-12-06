@@ -16,10 +16,10 @@ Estudiante de **Ingeniería en Sistemas de Información** en la Universidad de S
 
 ## 📁 Proyectos destacados
 
-- [Flappy Bird (Demo en Unity)](https://github.com/damianenriquez680/flappy_bird_unity) — demo hecho con Unity y C#, [juégalo aquí](https://damianenriquez680.github.io/flappy_bird_unity/)
-- [Generador de Datos Estudiantiles](https://github.com/damianenriquez680/generador_alumnos) — genera hasta 50,000 registros ficticios en SQL, CSV y JSON
-- [BiblioTeca](https://github.com/damianenriquez680/biblioteca_flask) — API REST con Flask y SQLite
-- [Juego 2D de Supervivencia](https://github.com/damianenriquez680/minijuego_2d) — en desarrollo, con JavaScript y Canvas
+| Proyecto | Descripción | Enlaces |
+|----------|-------------|---------|
+| **Flappy Bird (Demo en Unity)** | Demo hecho con Unity y C# | [![Jugar](https://img.shields.io/badge/Jugar-c8a96e?style=flat-square)](https://damianenriquez680.github.io/flappy_bird_unity/) [![Código](https://img.shields.io/badge/Código-0f1923?style=flat-square)](https://github.com/damianenriquez680/flappy_bird_unity) |
+| **Generador de Datos Estudiantiles** | Hasta 50,000 registros ficticios en SQL, CSV y JSON | [![Probar](https://img.shields.io/badge/Probar-c8a96e?style=flat-square)](https://damianenriquez680.github.io/generador_alumnos/generador) [![Código](https://img.shields.io/badge/Código-0f1923?style=flat-square)](https://github.com/damianenriquez680/generador_alumnos) |
 
 ---
 
